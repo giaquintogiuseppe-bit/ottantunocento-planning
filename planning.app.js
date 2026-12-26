@@ -2566,7 +2566,7 @@ function renderMagKpi(){
 // Alert: cantieri conclusi con materiali ancora fuori
 // ── INTEGRAZIONE BUONI DI CONSEGNA ────────────────────────────────────────
 
-const BUONI_URL = 'https://giaquintogiuseppe-bit.github.io/buono-consegna/buono-consegna.html';
+const BUONI_URL = 'https://giaquintogiuseppe-bit.github.io/buono-consegna/';
 
 function apriBuilonoDaMovimento({cantiereId, cantiereName, luogo, cliente, data, rientro, items}){
   const params = new URLSearchParams({
